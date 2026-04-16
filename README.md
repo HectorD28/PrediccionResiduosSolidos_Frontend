@@ -13,7 +13,7 @@ Aplicacion web en Next.js para estimar la generacion de residuos urbanos a parti
 1. Instala las dependencias:
 
 ```bash
-pnpm install
+npm install
 ```
 
 ## Ejecucion
@@ -21,7 +21,7 @@ pnpm install
 1. Inicia la aplicacion en modo desarrollo:
 
 ```bash
-pnpm dev
+npm run dev
 ```
 
 2. Abre la URL que muestre Next.js, normalmente:
@@ -32,10 +32,10 @@ http://localhost:3000
 
 ## Scripts disponibles
 
-- `pnpm dev`: ejecuta el entorno de desarrollo.
-- `pnpm build`: genera la version de produccion.
-- `pnpm start`: inicia la aplicacion compilada.
-- `pnpm lint`: ejecuta ESLint sobre el proyecto.
+- `npm dev`: ejecuta el entorno de desarrollo.
+- `npm build`: genera la version de produccion.
+- `npm start`: inicia la aplicacion compilada.
+- `npm lint`: ejecuta ESLint sobre el proyecto.
 
 ## API necesaria
 
